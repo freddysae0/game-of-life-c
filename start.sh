@@ -1,0 +1,1 @@
+gcc game_of_life.c -o game_of_life && ./game_of_life
